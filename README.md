@@ -5,7 +5,7 @@
 ![funny](./coolgifs/ieload.gif)
 ![funny](./coolgifs/mswin.gif)
 
-i am **backend** (most of the time) developer, **cybersecurity** enthusiast and **ML** researcher
+i am **ML researcher** and **quantitative trader**, into competitive machine learning
 
 briefly about me - [voropaew.com](https://voropaew.com)
 
